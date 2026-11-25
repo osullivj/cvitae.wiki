@@ -10,6 +10,6 @@ Stuff I've really enjoyed working on over the course of my career
 
 **Window**: a guilty pleasure, especially given how much of a Linux OSS fan boy I was back in the late 90s! But anyone who knows their OS history, and the work of Dave Cutler, will appreciate the stability and robustness of the Win2K line. All that win32 MFC DLL cdecl MS arcana was hard won knowledge, and I still enjoy using it. Although I'm disappointed by Win11, I'm still amazed at Windows backward compatibility.
 
-**Open source**: I saw ESR speak 
+**Open source**: I saw ESR speak in London back in 1997 and got OSS religion big time! Over the years I've published a lot of code on [my github](https://github.com/osullivj), and I've contributed to other OSS codebases too, for instance [pymqi](https://pypi.org/project/pymqi/).
 
  
