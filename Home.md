@@ -4,4 +4,4 @@ LinkedIn profile: [linkedin.com/in/osullivj](https://www.linkedin.com/in/osulliv
 
 My 20 year old [etrading blog](https://etrading.wordpress.com/): this entry - [25 million lines of Fortran](https://etrading.wordpress.com/2006/06/01/25-million-lines-of-fortran/) - made the front page of [Hacker News](https://news.ycombinator.com/item?id=10197197) in 2015
 
-My 90s conference papers have disappeared from the web. One 90s holdover does survive to evidence my participation in the [FpML](https://www.fpml.org/) standards process: [the FpML Architecture 1.0 spec](https://www.fpml.org/spec/rec-fpml-arch-1-0-2001-03-16/).
+My 90s conference papers have disappeared from the web. One 90s holdover does survive to evidence my participation in the [FpML](https://www.fpml.org/) standards process: [the FpML Architecture 1.0 spec](https://www.fpml.org/spec/rec-fpml-arch-1-0-2001-03-16/). And I did [co-author a book](https://www.amazon.co.uk/Enterprise-Client-Server-Technology-Processing/dp/1850321469)...
