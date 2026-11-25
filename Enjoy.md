@@ -8,4 +8,8 @@ Stuff I've really enjoyed working on over the course of my career
 
 **C++ & Python**: I've shipped lots of production code in Fortran, Java and C#. And some in Cobol and JavaScript. C++ and Python remain my favourites; C++ for it's combination of efficiency, expressive power and bare metal control. And Python for it's REPL interactivity, high level power, time to market, and well thought out internal C APIs. Both Python and C++ are multi-paradigm languages; one good reason they've persisted in the face of challenges from Ruby, C# and Java. 
 
+**Window**: a guilty pleasure, especially given how much of a Linux OSS fan boy I was back in the late 90s! But anyone who knows their OS history, and the work of Dave Cutler, will appreciate the stability and robustness of the Win2K line. All that win32 MFC DLL cdecl MS arcana was hard won knowledge, and I still enjoy using it. Although I'm disappointed by Win11, I'm still amazed at Windows backward compatibility.
+
+**Open source**: I saw ESR speak 
+
  
