@@ -6,4 +6,6 @@ Stuff I've really enjoyed working on over the course of my career
 
 **Low level**: I enjoy low level work, and over the years in search of speed I've recoded Fortran as x86, Python as C++, and most recently JavaScript as C++ compiled to WASM with NoDOM.
 
+C++ & Python: I've shipped lots of production code in Fortran, Java and C#. And some in Cobol and JavaScript. C++ and Python remain my favourites; C++ for it's combination of efficiency, expressive power and bare metal control. And Python for it's REPL interactivity, high level power, time to market, and well thought out internal C APIs. Both Python and C++ are multi-paradigm languages; one good reason they've persisted in the face of challenges from Ruby, C# and Java. 
+
  
